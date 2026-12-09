@@ -1,82 +1,55 @@
 <!doctype html>
-<html lang="en" dir="ltr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A personal website introducing me, my interests, and my goals.">
-  <meta name="theme-color" content="#080b14">
-  <title>Your Name | Personal Website</title>
-  <style>
-    :root{--bg:#080b14;--panel:#111827;--panel2:#0d1422;--text:#f4f7fb;--muted:#a8b2c4;--line:rgba(255,255,255,.10);--accent:#78a9ff;--accent2:#a78bfa}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(72,104,190,.18),transparent 36%),radial-gradient(ellipse at 5% 30%,rgba(124,58,237,.10),transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.7}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:5;background:rgba(8,11,20,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-    nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--accent)}
-    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
-    button{font:inherit;cursor:pointer}.lang{border:1px solid var(--line);border-radius:999px;background:#141d2e;color:var(--text);padding:9px 15px}
-    .hero{min-height:590px;display:grid;align-items:center;padding:80px 0 70px;position:relative}
-    .hero-inner{max-width:760px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#b8c9e8;border:1px solid var(--line);background:rgba(17,24,39,.7);padding:7px 13px;border-radius:999px;font-size:.86rem}
-    .dot{width:7px;height:7px;border-radius:50%;background:#76e0b5;box-shadow:0 0 14px #76e0b5}
-    h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.05;letter-spacing:-.055em;margin:25px 0 18px}
-    .gradient{background:linear-gradient(100deg,#fff 5%,#9dc3ff 48%,#c4a7ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{max-width:650px;color:var(--muted);font-size:clamp(1.05rem,2vw,1.22rem)}
-    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.2s}
-    .primary{background:linear-gradient(110deg,#5689ef,#9273e8);border:0;color:white;box-shadow:0 10px 35px rgba(89,126,235,.22)}.secondary{background:rgba(255,255,255,.04);color:var(--text)}
-    .btn:hover{transform:translateY(-2px)}
-    .section{padding:42px 0 76px}.section-head{margin-bottom:24px}.kicker{color:var(--accent);font-size:.82rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
-    h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:7px 0}.sub{color:var(--muted);margin:0;max-width:650px}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(20,29,46,.92),rgba(12,18,31,.94));border:1px solid var(--line);border-radius:18px;padding:24px;min-height:190px}
-    .icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:rgba(120,169,255,.12);color:#a8c8ff;font-size:1.2rem;margin-bottom:17px}
-    .card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
-    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.aboutbox{background:linear-gradient(145deg,rgba(20,29,46,.92),rgba(12,18,31,.94));border:1px solid var(--line);border-radius:18px;padding:28px}.quote{font-size:1.25rem;color:#dce7fa;margin:0 0 14px}
-    .pillrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#c5d2e8;font-size:.86rem;background:rgba(255,255,255,.03)}
-    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    [dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}[dir="rtl"] h1{letter-spacing:0}[dir="rtl"] .navlinks{direction:rtl}
-    @media(max-width:760px){.navlinks{display:none}.hero{min-height:510px;padding:70px 0}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.wrap{width:min(100% - 30px,600px)}}
-  </style>
-</head>
-<body>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#home">YOUR<span>SPACE</span></a>
-  <div class="navlinks"><a href="#about" data-en="About" data-ar="نبذة عني">About</a><a href="#interests" data-en="Interests" data-ar="اهتماماتي">Interests</a><a href="#goals" data-en="Goals" data-ar="أهدافي">Goals</a></div>
-  <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
-</nav></div></header>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="محمد جعفر — موقعي الشخصي واهتماماتي وهواياتي.">
+<meta name="theme-color" content="#16070c"><title>محمد جعفر | الموقع الشخصي</title>
+<style>
+:root{--bg:#10070b;--panel:#24101a;--red:#ef4260;--pink:#ff9caf;--gold:#f2c88b;--txt:#fff7fa;--muted:#c7aeb7;--line:#ffffff20}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;color:var(--txt);font-family:Tahoma,Arial,sans-serif;line-height:1.85;background:radial-gradient(ellipse at 12% 8%,#ef426033,transparent 35%),radial-gradient(ellipse at 90% 50%,#a80f3530,transparent 38%),linear-gradient(145deg,#10070b,#1a0710 55%,#0d080c);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.13;background-image:radial-gradient(#ffc2d0 1px,transparent 1px);background-size:25px 25px}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.progress{position:fixed;top:0;right:0;height:3px;width:0;z-index:30;background:linear-gradient(90deg,var(--pink),var(--red),var(--gold))}
+header{position:sticky;top:0;z-index:20;background:#10070bdc;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:900}.brand span{color:var(--pink)}
+.links{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.links a:hover{color:white}
+.hero{min-height:630px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px;padding:70px 0}
+.tag{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:99px;padding:7px 14px;background:#ffffff09;color:#ffd2dc;animation:up .7s both}
+.dot{width:8px;height:8px;border-radius:50%;background:#7de0aa;box-shadow:0 0 0 7px #7de0aa18}
+h1{font-size:clamp(3rem,7vw,6rem);line-height:1.12;margin:24px 0 12px}.gradient{background:linear-gradient(100deg,#fff,#ff9caf 48%,#f2c88b);background-size:180% auto;color:transparent;background-clip:text;-webkit-background-clip:text;animation:shine 6s linear infinite}
+.hero p,.sub{color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-flex;padding:12px 19px;border-radius:13px;border:1px solid var(--line);font-weight:bold;transition:.25s}.btn:hover{transform:translateY(-4px)}.primary{background:linear-gradient(110deg,#ef4260,#a80f35);border:0;box-shadow:0 12px 35px #ef426033}.secondary{background:#ffffff0b}
+.profile{display:flex;justify-content:center;position:relative}.frame{width:min(330px,78vw);aspect-ratio:4/5;padding:9px;border-radius:30px;background:linear-gradient(145deg,var(--pink),#a80f35,var(--gold));box-shadow:0 25px 75px #a80f3550;animation:float 6s ease-in-out infinite;transform:rotate(2deg)}
+.inside{height:100%;border-radius:23px;background:linear-gradient(145deg,#351321,#160b11);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px}
+.avatar{width:135px;height:135px;border-radius:50%;display:grid;place-items:center;font-size:3rem;font-weight:900;background:radial-gradient(circle at 30% 25%,#ffb4c1,#e23b5b 52%,#76102d);border:5px solid #ffffff2b;box-shadow:0 0 0 12px #ef426018;margin-bottom:20px}
+.inside strong{font-size:1.4rem}.inside small{color:#e8bdc8}.photo-note{font-size:.78rem;color:var(--muted);margin-top:13px}
+.chip{position:absolute;background:#28111b;border:1px solid var(--line);border-radius:13px;padding:8px 13px;animation:float 5s infinite}.chip.one{top:12%;right:0}.chip.two{bottom:12%;left:0;animation-delay:-2s}
+.section{padding:42px 0 68px}.head{margin-bottom:23px}.eyebrow{font-size:.78rem;color:var(--pink);font-weight:900;letter-spacing:.13em}h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:5px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.panel{background:linear-gradient(145deg,#2b111ddd,#180b12ed);border:1px solid var(--line);border-radius:20px;padding:23px;transition:.3s}.card{min-height:175px;position:relative;overflow:hidden}.card:hover{transform:translateY(-7px);border-color:#ff9caf77;box-shadow:0 18px 45px #a80f3526}.ico{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;background:#ef426026;font-size:1.3rem;margin-bottom:12px}.card h3{margin:0 0 5px}.card p{margin:0;color:var(--muted);font-size:.93rem}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.quote{font-size:1.22rem;font-weight:bold;color:#ffe1e7;margin:0 0 9px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.pill{padding:6px 12px;border:1px solid var(--line);border-radius:99px;color:#f5cbd4;background:#ffffff08;font-size:.86rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.slot{min-height:170px;border:1px dashed #ff9caf66;border-radius:18px;background:linear-gradient(145deg,#ef42601f,#ffffff06);display:grid;place-items:center;text-align:center;padding:18px;color:var(--muted)}.slot b{display:block;color:white}
+.contact{text-align:center;border:1px solid var(--line);border-radius:23px;padding:38px 20px;background:linear-gradient(120deg,#a80f353b,#ef426015,#f2c88b0d)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.88rem}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes shine{to{background-position:180% center}}@keyframes float{0%,100%{translate:0 0}50%{translate:0 -13px}}
+@media(max-width:780px){.hero{grid-template-columns:1fr;text-align:center;padding:60px 0;gap:42px}.hero p{margin:auto}.actions{justify-content:center}.frame{width:255px}.links{display:none}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.grid,.gallery{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="progress" id="progress"></div>
+<header><div class="wrap"><nav><a class="brand" href="#home">محمد <span>جعفر</span></a><div class="links"><a href="#about">من أنا</a><a href="#hobbies">هواياتي</a><a href="#favorites">أشياء أحبها</a><a href="#gallery">الصور</a><a href="#contact">تواصل</a></div><span style="color:#ff9caf;font-size:.85rem">PERSONAL WEBSITE</span></nav></div></header>
 <main>
-<section class="hero wrap" id="home"><div class="hero-inner">
-  <div class="eyebrow"><span class="dot"></span><span data-en="A little corner of the internet" data-ar="مساحتي الصغيرة على الإنترنت">A little corner of the internet</span></div>
-  <h1><span data-en="Hello, I'm" data-ar="مرحبًا، أنا">Hello, I'm</span><br><span class="gradient" data-en="Your Name" data-ar="اسمك هنا">Your Name</span></h1>
-  <p class="lead" data-en="Welcome to my personal space. Here I share a little about who I am, what I enjoy, and the goals I'm working toward." data-ar="أهلًا بك في موقعي الشخصي. هنا أشارك نبذة بسيطة عني، واهتماماتي، والأهداف التي أسعى لتحقيقها.">Welcome to my personal space. Here I share a little about who I am, what I enjoy, and the goals I'm working toward.</p>
-  <div class="actions"><a class="btn primary" href="#about" data-en="Get to know me" data-ar="تعرّف عليّ">Get to know me</a><a class="btn secondary" href="#interests" data-en="Explore my interests" data-ar="اكتشف اهتماماتي">Explore my interests</a></div>
-</div></section>
-<section class="section wrap" id="about"><div class="section-head"><div class="kicker" data-en="01 / About" data-ar="٠١ / نبذة عني">01 / About</div><h2 data-en="A bit about me" data-ar="نبذة بسيطة عني">A bit about me</h2><p class="sub" data-en="Everyone has a story. This is where mine begins." data-ar="لكل شخص حكاية، وهذه بداية حكايتي.">Everyone has a story. This is where mine begins.</p></div>
-<div class="about"><div class="aboutbox"><p class="quote" data-en="“Stay curious. Keep learning. Build something meaningful.”" data-ar="«خليك فضولي، واستمر في التعلّم، واصنع شيئًا له معنى.»">“Stay curious. Keep learning. Build something meaningful.”</p><p class="sub" data-en="I'm someone who enjoys discovering new ideas, learning useful skills, and making steady progress. Replace this paragraph with your own short introduction." data-ar="أنا شخص أحب اكتشاف الأفكار الجديدة، وتعلّم المهارات المفيدة، والتطور خطوة بخطوة. استبدل هذه الفقرة بنبذة قصيرة عن نفسك.">I'm someone who enjoys discovering new ideas, learning useful skills, and making steady progress. Replace this paragraph with your own short introduction.</p></div>
-<div class="aboutbox"><div class="kicker" data-en="A few things I value" data-ar="أشياء أقدّرها">A few things I value</div><div class="pillrow"><span class="pill" data-en="Curiosity" data-ar="حب الاستطلاع">Curiosity</span><span class="pill" data-en="Consistency" data-ar="الاستمرارية">Consistency</span><span class="pill" data-en="Creativity" data-ar="الإبداع">Creativity</span><span class="pill" data-en="Kindness" data-ar="اللطف">Kindness</span></div></div></div></section>
-<section class="section wrap" id="interests"><div class="section-head"><div class="kicker" data-en="02 / Interests" data-ar="٠٢ / اهتماماتي">02 / Interests</div><h2 data-en="Things I enjoy" data-ar="أشياء أحبها">Things I enjoy</h2><p class="sub" data-en="A few interests that make my days more interesting." data-ar="بعض الاهتمامات التي تضيف لحياتي متعة ومعرفة.">A few interests that make my days more interesting.</p></div>
-<div class="grid">
-  <article class="card"><div class="icon">✦</div><h3 data-en="Learning" data-ar="التعلّم">Learning</h3><p data-en="Exploring new topics and understanding how things work." data-ar="اكتشاف موضوعات جديدة وفهم كيف تعمل الأشياء.">Exploring new topics and understanding how things work.</p></article>
-  <article class="card"><div class="icon">⌘</div><h3 data-en="Technology" data-ar="التكنولوجيا">Technology</h3><p data-en="Following useful tools, digital creativity, and new ideas." data-ar="متابعة الأدوات المفيدة والإبداع الرقمي والأفكار الجديدة.">Following useful tools, digital creativity, and new ideas.</p></article>
-  <article class="card"><div class="icon">▤</div><h3 data-en="Reading" data-ar="القراءة">Reading</h3><p data-en="Enjoying stories, books, and perspectives that broaden my mind." data-ar="الاستمتاع بالقصص والكتب ووجهات النظر التي توسّع مداركي.">Enjoying stories, books, and perspectives that broaden my mind.</p></article>
-</div></section>
-<section class="section wrap" id="goals"><div class="section-head"><div class="kicker" data-en="03 / Goals" data-ar="٠٣ / أهدافي">03 / Goals</div><h2 data-en="Always moving forward" data-ar="دائمًا إلى الأمام">Always moving forward</h2></div>
-<div class="about"><div class="aboutbox"><p class="quote" data-en="Small steps every day lead to big changes." data-ar="الخطوات الصغيرة كل يوم تصنع تغييرات كبيرة.">Small steps every day lead to big changes.</p><p class="sub" data-en="I'm working on becoming a better version of myself through learning, patience, and consistent effort." data-ar="أعمل على تطوير نفسي من خلال التعلّم والصبر والاستمرار في المحاولة.">I'm working on becoming a better version of myself through learning, patience, and consistent effort.</p></div><div class="aboutbox"><div class="kicker" data-en="A note to myself" data-ar="رسالة لنفسي">A note to myself</div><p class="sub" data-en="Focus on progress, not perfection. Be proud of every step." data-ar="ركّز على التقدّم لا الكمال، وافتخر بكل خطوة تخطوها.">Focus on progress, not perfection. Be proud of every step.</p></div></div></section>
-</main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> <span data-en="Your Name. Made with care." data-ar="اسمك. صُنع بعناية.">Your Name. Made with care.</span></span><span data-en="A personal website" data-ar="موقع شخصي">A personal website</span></div></footer>
+<section class="hero wrap" id="home"><div><div class="tag"><span class="dot"></span> أهلاً بك في موقعي الشخصي</div><h1>أنا <span class="gradient">محمد جعفر</span></h1><p>مساحتي الشخصية على الإنترنت؛ أشارك فيها اهتماماتي وهواياتي والأشياء التي أحبها، وأوثّق رحلتي في التعلّم والتطور.</p><div class="actions"><a class="btn primary" href="#about">اكتشف موقعي ←</a><a class="btn secondary" href="#gallery">شاهد الصور</a></div></div>
+<div class="profile"><div class="frame"><div class="inside"><div class="avatar">م ج</div><strong>محمد جعفر</strong><small>الموقع الشخصي</small><div class="photo-note">مكان صورتك الشخصية — أرسل صورتك لنضعها هنا</div></div></div><div class="chip one">✨ أهلاً وسهلاً</div><div class="chip two">🔴 My Personal Space</div></div></section>
+<section class="section wrap reveal" id="about"><div class="head"><div class="eyebrow">01 — نبذة شخصية</div><h2>من أنا؟</h2><p class="sub">تعرف على محمد جعفر من خلال هذه المساحة الشخصية.</p></div><div class="about"><div class="panel"><p class="quote">«كل يوم فرصة جديدة للتعلّم واكتشاف شيء مختلف.»</p><p class="sub">أنا محمد جعفر. أحب استكشاف الأفكار الجديدة والتعلّم وتجربة أشياء متنوعة. هذا الموقع مساحة تجمع الأشياء التي تهمني، ويمكن إضافة تفاصيل أكثر عني لاحقًا.</p></div><div class="panel"><b>أشياء أقدّرها</b><div class="pills"><span class="pill">التعلّم</span><span class="pill">الطموح</span><span class="pill">الإبداع</span><span class="pill">الاستمرارية</span><span class="pill">التجربة</span></div></div></div></section>
+<section class="section wrap reveal" id="hobbies"><div class="head"><div class="eyebrow">02 — اهتماماتي</div><h2>هواياتي واهتماماتي</h2><p class="sub">مساحات متنوعة لمشاركة ما تحب وتتعلمه.</p></div><div class="grid">
+<article class="card"><div class="ico">📚</div><h3>القراءة والكتب</h3><p>روايات وكتب وأفكار تستحق المشاركة.</p></article><article class="card"><div class="ico">💻</div><h3>التكنولوجيا</h3><p>التقنية والأجهزة والتطبيقات والأدوات الرقمية.</p></article><article class="card"><div class="ico">🎯</div><h3>التعلّم والتطوير</h3><p>مهارات جديدة وأهداف وخطوات نحو الأفضل.</p></article><article class="card"><div class="ico">🎮</div><h3>الألعاب والترفيه</h3><p>ألعاب وتجارب ومحتوى ترفيهي.</p></article><article class="card"><div class="ico">⚽</div><h3>الرياضة</h3><p>اهتمامات رياضية وأشياء أتابعها.</p></article><article class="card"><div class="ico">🎨</div><h3>أفكار متنوعة</h3><p>مساحة لأي فكرة أو تجربة جديدة.</p></article></div></section>
+<section class="section wrap reveal" id="favorites"><div class="head"><div class="eyebrow">03 — أشياء أحبها</div><h2>حلويات ومنتجات وأشياء مميزة</h2><p class="sub">ركن متنوع لعرض الأشياء المفضلة والتوصيات والمحتوى الذي تريد مشاركته.</p></div><div class="grid"><article class="card"><div class="ico">🍰</div><h3>الحلويات والأطعمة</h3><p>حلويات وأكلات ووصفات وأماكن تحب اكتشافها.</p></article><article class="card"><div class="ico">🛍️</div><h3>منتجات مميزة</h3><p>منتجات وأدوات وتجهيزات تجدها مفيدة أو ممتعة.</p></article><article class="card"><div class="ico">⭐</div><h3>ترشيحاتي</h3><p>كتب وتطبيقات ومواقع وأشياء تستحق التجربة.</p></article></div></section>
+<section class="section wrap reveal" id="gallery"><div class="head"><div class="eyebrow">04 — معرض الصور</div><h2>لحظات وصور</h2><p class="sub">سنضيف صورك الشخصية وصور الأشياء التي تحب مشاركتها هنا.</p></div><div class="gallery"><div class="slot"><div><b>صورتك الشخصية</b>أرسل صورتك لنضعها هنا</div></div><div class="slot"><div><b>صور اهتماماتك</b>كتب، تقنية، هوايات</div></div><div class="slot"><div><b>أشياء تحبها</b>حلويات ومنتجات وصور أخرى</div></div></div></section>
+<section class="section wrap reveal" id="contact"><div class="contact"><div class="eyebrow">05 — تواصل</div><h2>سعيد بزيارتك لموقعي</h2><p class="sub" style="margin:0 auto 20px">يمكن إضافة روابط حسابات التواصل أو بريد إلكتروني هنا لاحقًا. لا تنشر بيانات خاصة مثل عنوان المنزل أو رقمك الشخصي.</p><a class="btn primary" href="#home">العودة للأعلى ↑</a></div></section>
+</main><footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>© <span id="year"></span> محمد جعفر</span><span>صُنع بشغف ❤️</span></div></footer>
 <script>
-  let lang = "en";
-  const btn = document.getElementById("langBtn");
-  function setLanguage(next) {
-    lang = next;
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-    document.querySelectorAll("[data-en][data-ar]").forEach(el => {
-      el.textContent = el.dataset[lang];
-    });
-    btn.textContent = lang === "en" ? "العربية" : "English";
-    document.title = lang === "en" ? "Your Name | Personal Website" : "اسمك | الموقع الشخصي";
-  }
-  btn.addEventListener("click", () => setLanguage(lang === "en" ? "ar" : "en"));
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-</body></html>
+document.getElementById('year').textContent=new Date().getFullYear();
+addEventListener('scroll',()=>{let m=document.documentElement.scrollHeight-innerHeight;document.getElementById('progress').style.width=(m?scrollY/m*100:0)+'%'});
+let els=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){let ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');ob.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>ob.observe(e))}else els.forEach(e=>e.classList.add('show'));
+</script></body></html>
